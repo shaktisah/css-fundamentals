@@ -1,0 +1,33 @@
+h1{
+    color: blue;
+    background-color: black;
+}
+
+ul{
+    color: red;
+    background-color: blue;
+}
+
+
+/* select by class name */
+/* you need top apply dot(.)first */
+.first{
+    color: yellow;
+    background-color: green;
+}
+
+.second{
+    color: pink;
+    background-color: black;
+
+}
+
+/* select by id */
+/* id is always unique */
+/* use # then id name */
+
+#third{
+    color: yellow;
+    background-color: violet;
+}
+

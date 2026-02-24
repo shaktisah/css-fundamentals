@@ -1,0 +1,17 @@
+/* overflow and clear */
+
+
+.img1{
+    height: 150px;
+    width: auto;
+    /* float: left; */
+     float: right;
+    margin-right:20px ;
+}
+
+.img2{
+    height: 200px;
+    width: auto;
+    float: left;
+    margin-right: 20px;
+} 

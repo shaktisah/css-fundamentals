@@ -1,0 +1,28 @@
+/* important */
+
+h1{
+    background-color: red !important;
+}
+
+/*id  */
+
+#first{
+    background-color: blue;
+}
+
+/* class */
+
+.first{
+    background-color: black;
+}
+
+/* descendent */
+body h1{
+    background-color: aqua;
+
+}
+
+/* child */
+body > h1{
+    background-color: yellow;
+}

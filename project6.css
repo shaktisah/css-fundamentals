@@ -1,0 +1,14 @@
+   
+header{
+    background-color: aqua;
+    position: fixed;
+    /* width: 100%; */
+
+    top: 0px;
+    left: 0px;
+    right: 0px;
+   }
+
+   main{
+    padding-top: 100px;
+   }

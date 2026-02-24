@@ -1,0 +1,41 @@
+/* body{
+    background-color: red;
+} */
+
+
+
+/*  select(*) you can change all tag colour */
+/* universal selector */
+
+
+*{
+    background-color: yellow;
+    color: red;
+}
+
+
+
+/* group selector */
+
+/* h2,h3,p,#third{
+    background-color: greenyellow;
+} */
+
+
+/* select by attrubets */
+
+/* h2[draggable="true"]{
+    background-color: skyblue;
+} */
+
+
+/* select by descedent */
+
+/* section p{
+    background-color: yellow;
+} */
+
+/* select by child */
+/* section > p{
+    background-color: aqua;
+} */

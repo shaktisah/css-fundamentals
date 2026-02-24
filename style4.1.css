@@ -1,0 +1,9 @@
+h1{
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+    border: 5px blue solid;
+     box-sizing: border-box;  /*content size is 170 *170 */
+      margin: 10;  /*not consider */
+}

@@ -1,0 +1,27 @@
+.container{
+    background-color: aqua;
+    height: 800px;
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: orange;
+    margin: 10px;
+    /* box-shadow: 10px 10px; */
+    /* box-shadow: -10px -10px 4px black; */
+    border-radius: 50%;
+    transition-property: background-color;
+transition-duration:3s;
+transition-timing-function:ease-in;
+transition-delay: 2s;
+}
+
+
+.box:hover{
+    background-color: black;
+}

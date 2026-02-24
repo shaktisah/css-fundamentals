@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+}
+
+body{
+    background-color: rgb(247, 243, 243);
+}
+
+.card:hover{
+    background-color: white;
+    border-color:white ;
+   
+}
+
+.card{
+    display: inline-block;
+    margin-top: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+    border: 10px solid rgb(247, 243, 243);
+     border-radius: 20px;
+}
+
+.box{
+    display: inline-block;
+}
+
+.img{
+    height: 200px;
+    width: 280px;
+    border-radius: 20px;
+}
+
+.Restaurant_name{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 3px;
+    margin-bottom: 3px;
+}
+
+.Restaurant,.food, .location{
+    position: relative;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.rating{
+    background-color: rgb(30, 131, 30);
+   color: white;
+   border-radius: 7px;
+   padding: 2px;
+   position: absolute;
+   right: 5px;
+
+}
+
+.price{
+    position: absolute;
+    right: 5px;
+}
+
+.distance{
+    position: absolute;
+    right: 5px;
+}
+
+.food,.location_name{
+    font-size: 15px;
+    color: rgb(58, 57, 57);
+}
+
+.distance{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.image{
+    position: relative;
+}
+
+.off{
+    position: absolute;
+    bottom: 18px;
+    left: 5px;
+    font-size: 25px;
+    color: white;
+    background-color: rgba(0, 128, 0, 0.5);
+
+
+}
+
+
+/* header */
+
+
+
+.box1{
+    display: inline-block;
+}
+
+.first{
+    margin-left: 150px;
+    margin-top: 10px;
+}
+.second{
+    padding-bottom: 10px;
+   position: sticky;
+   top: 0px;
+   background-color: white;
+    
+}
+
+
+.brand{
+    margin-right: 50px;
+    font-weight: bold;
+    font-size: 25px;
+
+}
+
+.searching{
+    font: size 15px;
+    width: 300px;
+    margin-right: 50px;
+    position: relative;
+    bottom: 9px;
+    height: 20px;
+ 
+   
+}
+
+button{
+    height: 30px;
+    width: 80px;
+    position: relative;
+    bottom: 8px;
+    font-size: 15px;
+    margin:10px;
+    background-color: white;
+    border: none;
+    color: rgb(137, 133, 133);
+    
+}
+
+.head{
+    background-color: white;
+}
+
+.dining1{
+    width: 40px;
+    height: 40px;
+    
+   }
+
+.dine{
+    position: relative;
+    bottom: 10px;
+    color: rgb(92, 90, 90);
+    margin-left: 3px;
+}
+
+.delivery{
+    margin-left: 20px;
+    margin-right:20px;
+}
+
+.third{
+    height: 300px;
+    background-color: rgb(165, 163, 163);    
+}
+
+.dining{
+    margin-left: 160px;
+}

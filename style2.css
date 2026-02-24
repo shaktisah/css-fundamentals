@@ -1,0 +1,64 @@
+/* h1{
+    color: red;
+}
+
+h2{
+    color: aqua;
+} */
+
+/* change by rgb */
+/* range:0-255 */
+
+/* h1{
+    color: rgb(24, 224, 18);
+} */
+
+/* by hexadecimal */
+/* h2{
+    color: #23586f;
+} */
+
+/* hsl */
+/* p{
+    color: hsl(27, 70%, 35%);
+} */
+
+/* change by rgba */
+/* a means intensity */
+
+/* h1{
+    color: rgba(20, 30, 52, 0.5);
+   
+    font-family: 'Courier New', Courier, monospace;
+} */
+
+
+/* background  */
+body{
+    background-image:url(./image.png);
+    background-size: cover;
+}
+
+
+
+/* font size */
+/* h1{
+    font-size: 20px;
+} */
+
+
+/* em */
+
+/* h1{
+    font-size: 4em;
+} */
+
+/* rem */
+/* h1{
+    font-size: 7rem;
+} */
+
+/* by % */
+h1{
+   font-size: 40%;
+}

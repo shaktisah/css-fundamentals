@@ -1,0 +1,13 @@
+.img1{
+    height: 150px;
+    width: auto;
+    float: right;
+}
+
+.img2{
+    height: 200px;
+    width: auto;
+    float: right;
+    /* clear: right; */
+    clear: both;
+}

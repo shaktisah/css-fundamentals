@@ -1,0 +1,36 @@
+.container{
+    background-color:blanchedalmond;
+    margin-left: 200px;
+    margin-top: 150px;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    display: inline-block;
+}
+
+.box1{
+    background-color: red;
+}
+
+.box2{
+    /* background-color:fuchsia;
+    position: relative;
+    top: 30px;
+    left: 30px; */
+
+
+    background-color: aqua;
+    position: absolute;  
+top: 10px;
+}
+
+.box3{
+    background-color: green;
+}
+
+.box4{
+    background-color:yellow;
+}

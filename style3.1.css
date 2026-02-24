@@ -1,0 +1,47 @@
+/* cascading */
+
+/* ordering */
+/* h1{
+    background-color: beige;
+    color: aqua;
+}
+
+h1{
+    font-size:normal;
+    background-color: black;
+} */
+
+
+/* specificity */
+
+/* element tag */
+h1{
+    background-color: red; 
+}
+
+/* id tag */
+#first{
+    background-color: pink;
+}
+
+/* class tag */
+.first{
+    background-color: blue; 
+}
+
+/* attributes */
+/* h1[draggable:"true"] {
+    background-color: red;
+} */
+
+
+/* descendent */
+body h1{
+    background-color: blanchedalmond;
+}
+
+body > h1{
+    background-color: antiquewhite;
+}
+
+

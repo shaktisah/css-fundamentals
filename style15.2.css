@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    height: 100vh;
+    width: 100vw;
+}
+.container{
+    background-color: greenyellow;
+    height: 100%;
+    margin: 10xp;
+    gap: 1rem;
+    display: grid;
+    /* grid-template-columns: repeat(4,1fr); */
+     grid-template-columns: repeat(auto-fit,minmax(300px, 300px));
+    
+}
+
+.box{
+    background-color: yellow;
+    font-size: 2rem;
+   
+
+}

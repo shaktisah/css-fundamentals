@@ -1,0 +1,10 @@
+.container{
+    display: flex;
+    align-items: baseline;
+}
+.first{
+    font-size: 30px;
+}
+.second{
+    font-size: 10px;
+}

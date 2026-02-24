@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+}
+
+.first,.third{
+    display: inline-block;
+    background-color: blue Nordic cross;
+    width: 80vw;
+    height: 10vh;
+
+}
+
+.second,.fourth{
+    display: inline-block;
+     background-color: blue Nordic cross;
+    width: 80vw;
+    height: 10vh;
+}
